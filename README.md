@@ -13,7 +13,7 @@ An end-to-end time-series forecasting pipeline built using **Meta Prophet** and 
 
 ## 📊 Forecast Results
 
-![Actual vs Forecasted Sales](download(1).png)
+![Actual vs Forecasted Sales](result.png)
 
 ### Model Accuracy Metrics
 | Metric | Value |
